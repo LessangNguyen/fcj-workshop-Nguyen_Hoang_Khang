@@ -23,7 +23,7 @@ To objectively reflect on my internship journey, I present my self-evaluation ba
 | 2   | **Learning Ability**                | Absorbing new concepts and adapting quickly                                                            | ☐    | ✅   | ☐       |
 | 3   | **Proactiveness**                   | Self-learning and taking initiative without waiting for instructions                                   | ☐    | ✅   | ☐       |
 | 4   | **Sense of Responsibility**         | Completing tasks on time while ensuring quality standards                                              | ✅   | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and standard workflows                                                   | ☐    | ☐    | ✅       |
+| 5   | **Discipline**                      | Adhering to schedules, rules, and standard workflows                                                   | ✅    | ☐    | ☐       |
 | 6   | **Growth Mindset**                  | Openness to receiving feedback and continuous self-improvement                                         | ☐    | ✅   | ☐       |
 | 7   | **Communication**                   | Presenting ideas and reporting progress clearly                                                        | ✅   | ☐    | ☐       |
 | 8   | **Teamwork**                        | Collaborating effectively with colleagues and contributing to group efforts                            | ✅   | ☐    | ☐       |
