@@ -92,14 +92,14 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 
 | Nhóm nội dung | Thư mục | Phạm vi |
 | :--- | :--- | :--- |
-| Hồ sơ | `content/` | Thông tin sinh viên & tổng quan báo cáo ([EN](content/_index.md) · [VI](content/_index.vi.md)) |
-| Worklog | `content/1-Worklog/` | Tiến độ từng tuần trong 12 tuần (`1.1` – `1.12`) |
-| Proposal | `content/2-Proposal/` | Đề xuất dự án MediMind Clinical AI, kiến trúc AWS 3 tầng & FinOps |
-| Blog | `content/3-BlogsPosted/` | 3 bài viết kỹ thuật: Amazon Connect Health, AWS HealthImaging, Amazon DocumentDB |
-| Events | `content/4-EventParticipated/` | Nội dung và minh chứng 4 sự kiện AWS & Cloud/AI (`4.1` – `4.4`) |
-| Workshop | `content/5-Workshop/` | Các bước triển khai thực tế MediMind Clinical AI trên AWS (`5.1–5.5` hoàn thành; `5.6` chờ sau nghiệm thu) |
-| Evaluation | `content/6-Self-evaluation/` | Tự đánh giá 12 tiêu chí năng lực & kế hoạch cải thiện |
-| Feedback | `content/7-Feedback/` | Phản hồi và góp ý chương trình FCAJ |
+| Hồ sơ | [`content/`](content/) | Thông tin sinh viên & tổng quan báo cáo ([EN](content/_index.md) · [VI](content/_index.vi.md)) |
+| Worklog | [`content/1-Worklog/`](content/1-Worklog/) | Tiến độ từng tuần trong 12 tuần (`1.1` – `1.12`) |
+| Proposal | [`content/2-Proposal/`](content/2-Proposal/) | Đề xuất dự án MediMind Clinical AI, kiến trúc AWS 3 tầng & FinOps |
+| Blog | [`content/3-BlogsPosted/`](content/3-BlogsPosted/) | 3 bài viết kỹ thuật: Amazon Connect Health, AWS HealthImaging, Amazon DocumentDB |
+| Events | [`content/4-EventParticipated/`](content/4-EventParticipated/) | Nội dung và minh chứng 4 sự kiện AWS & Cloud/AI (`4.1` – `4.4`) |
+| Workshop | [`content/5-Workshop/`](content/5-Workshop/) | Các bước triển khai thực tế MediMind Clinical AI trên AWS (`5.1–5.5` hoàn thành; `5.6` chờ sau nghiệm thu) |
+| Evaluation | [`content/6-Self-evaluation/`](content/6-Self-evaluation/) | Tự đánh giá 12 tiêu chí năng lực & kế hoạch cải thiện |
+| Feedback | [`content/7-Feedback/`](content/7-Feedback/) | Phản hồi và góp ý chương trình FCAJ |
 
 ---
 
@@ -114,12 +114,12 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 
 | Chương | Các bước thực hiện | Trạng thái |
 | :--- | :--- | :---: |
-| **5.1. Tổng quan & Kiến trúc** | Bài toán lâm sàng, 5 phân hệ MediMind, kiến trúc AWS VPC 3 tầng (`10.0.0.0/16`) & dự toán chi phí (`~$16.86/tháng` demo · `$207.28/tháng` live 24/7 · `$228.76/tháng` Multi-AZ) | ✅ Hoàn thành |
-| **5.2. Các bước chuẩn bị** | Chọn Region `ap-southeast-1`, xác thực AWS CLI trên CloudShell & chuẩn bị nhánh `main` + khóa API | ✅ Hoàn thành |
-| **5.3. Hạ tầng AWS 3 Tầng** | 9 bước tuần tự: VPC & 6 Subnets → IGW/2 NAT GW/Route Tables → 3 SG lồng nhau → IAM Role → RDS PostgreSQL 16.16 → S3 Backup → 3 Secrets Manager → S3 Gateway Endpoint | ✅ Hoàn thành |
-| **5.4. Đóng gói & Triển khai** | 9 bước tuần tự: ECR & CodeBuild (`333.87 MB`) → Private EC2 + EBS `20 GB` KMS → SSM & Auto-RAG → ALB/TG → AWS WAF (4 luật) → CloudFront HTTPS → Amazon EFS → Dual-AZ ASG (`2 Healthy`) | ✅ Hoàn thành |
-| **5.5. Vận hành & Kiểm thử Live** | CloudWatch Logs & 5 Alarms + SNS, `$20` AWS Budgets, xác thực Live `/health`, WAF SQLi `403` & Clinical Triage Red Flag | ✅ Hoàn thành |
-| **5.6. Dọn dẹp tài nguyên** | Runbook xóa toàn bộ tài nguyên AWS & đối soát Billing về `$0` sau nghiệm thu | ⏳ Chưa thực hiện *(sau bảo vệ)* |
+| [**5.1. Tổng quan & Kiến trúc**](content/5-Workshop/5.1-Workshop-overview/) | Bài toán lâm sàng, 5 phân hệ MediMind, kiến trúc AWS VPC 3 tầng (`10.0.0.0/16`) & dự toán chi phí (`~$16.86/tháng` demo · `$207.28/tháng` live 24/7 · `$228.76/tháng` Multi-AZ) | ✅ Hoàn thành |
+| [**5.2. Các bước chuẩn bị**](content/5-Workshop/5.2-Prerequisite/) | Chọn Region `ap-southeast-1`, xác thực AWS CLI trên CloudShell & chuẩn bị nhánh `main` + khóa API | ✅ Hoàn thành |
+| [**5.3. Hạ tầng AWS 3 Tầng**](content/5-Workshop/5.3-AWS-Infrastructure/) | 9 bước tuần tự: VPC & 6 Subnets → IGW/2 NAT GW/Route Tables → 3 SG lồng nhau → IAM Role → RDS PostgreSQL 16.16 → S3 Backup → 3 Secrets Manager → S3 Gateway Endpoint | ✅ Hoàn thành |
+| [**5.4. Đóng gói & Triển khai**](content/5-Workshop/5.4-Deploy-MediMind/) | 9 bước tuần tự: ECR & CodeBuild (`333.87 MB`) → Private EC2 + EBS `20 GB` KMS → SSM & Auto-RAG → ALB/TG → AWS WAF (4 luật) → CloudFront HTTPS → Amazon EFS → Dual-AZ ASG (`2 Healthy`) | ✅ Hoàn thành |
+| [**5.5. Vận hành & Kiểm thử Live**](content/5-Workshop/5.5-Operations/) | CloudWatch Logs & 5 Alarms + SNS, `$20` AWS Budgets, xác thực Live `/health`, WAF SQLi `403` & Clinical Triage Red Flag | ✅ Hoàn thành |
+| [**5.6. Dọn dẹp tài nguyên**](content/5-Workshop/5.6-Cleanup/) | Runbook xóa toàn bộ tài nguyên AWS & đối soát Billing về `$0` sau nghiệm thu | ⏳ Chưa thực hiện *(sau bảo vệ)* |
 
 ---
 
@@ -200,11 +200,15 @@ Toàn bộ hệ thống cô lập theo 3 tầng mạng (`Public` → `Private Ap
 | :---: | :---: |
 | ![EFS Overview](static/images/5-Workshop/5.5-Operations/18c-efs-overview.png) | ![ALB 2 Healthy](static/images/5-Workshop/5.5-Operations/21-alb-2healthy.png) |
 
-| Live `/health` qua CloudFront HTTPS | AWS WAF chặn SQLi (`403`) & Live Clinical Triage |
+| Live `/health` qua CloudFront HTTPS | AWS WAF chặn SQLi (`403`) |
 | :---: | :---: |
 | ![Live Health CloudFront](static/images/5-Workshop/5.5-Operations/22-live-health-cloudfront.jpg) | ![WAF SQLi 403](static/images/5-Workshop/5.5-Operations/23a-waf-sqli-403.png) |
 
-> **Mục 5.6 (Dọn dẹp tài nguyên)** đã chuẩn bị sẵn runbook trong `content/5-Workshop/5.6-Cleanup/` và sẽ được thực thi sau khi hoàn tất buổi nghiệm thu & demo thực tế để đưa chi phí AWS về `$0`.
+| Dual-AZ Auto Scaling Group (`medimind-asg`) | Live Clinical Triage (Red Flag 115) |
+| :---: | :---: |
+| ![ASG Console](static/images/5-Workshop/5.5-Operations/19-asg-console.png) | ![Live Clinical Triage Red Flag](static/images/5-Workshop/5.5-Operations/24-live-clinical-triage-redflag.jpg) |
+
+> **Mục 5.6 (Dọn dẹp tài nguyên)** đã chuẩn bị sẵn runbook trong [`content/5-Workshop/5.6-Cleanup/`](content/5-Workshop/5.6-Cleanup/) và sẽ được thực thi sau khi hoàn tất buổi nghiệm thu & demo thực tế để đưa chi phí AWS về `$0`.
 
 ---
 

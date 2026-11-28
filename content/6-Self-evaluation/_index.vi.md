@@ -1,7 +1,7 @@
 ---
 report_key: "selfEvaluation"
 report_language: "vi"
-report_shared: {"ratings":{"1":"fair","2":"fair","3":"fair","4":"good","5":"average","6":"fair","7":"good","8":"good","9":"good","10":"fair","11":"good","12":"good"}}
+report_shared: {"ratings":{"1":"fair","2":"fair","3":"fair","4":"good","5":"good","6":"fair","7":"good","8":"good","9":"good","10":"fair","11":"good","12":"good"}}
 report_fields: {"narrative":"Trong suốt thời gian thực tập tại **[AWS]** từ **[14/09/2026]** đến **[14/12/2026]**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  \nTôi đã tham gia **[làm dự án Trợ Lí y tế ảo]**, qua đó cải thiện kỹ năng **[liệt kê kỹ năng: lập trình, phân tích, viết báo cáo, giao tiếp…]**.  \n\nVề tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy, và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.\n\nĐể phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:","improvement":"- Nâng cao tính kỹ luật, chấp hành nghiêm chỉnh nội quy của công ty hoặc bất kỳ trong một tổ chức nào\n- Cải thiện trong cách tư duy giải quyết vấn đề\n- Học cách giao tiếp tốt hơn trong giao tiếp hằng ngày và trong công việc, xử lý tình huống"}
 title: "Tự đánh giá"
 date: 2024-01-01
