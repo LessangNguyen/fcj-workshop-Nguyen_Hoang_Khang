@@ -8,7 +8,7 @@
 [![Languages](https://img.shields.io/badge/Languages-VI_%7C_EN-green.svg)](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/)
 [![Content](https://img.shields.io/badge/Content-Markdown-blue.svg)](content/)
 
-**[🌐 Xem báo cáo trực tuyến](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/)** · **[🎟️ Sự kiện & hoạt động cộng đồng](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/events)** · **[🛠️ Workshop MediMind AWS](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop)**
+**[🌐 Xem báo cáo trực tuyến](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/)** · **[🎟️ Sự kiện & hoạt động cộng đồng](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/events)** · **[🛠️ Workshop MediMind AWS](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop)** · **[🎬 Live Demo & Video](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop/5.7)**
 
 ---
 
@@ -26,6 +26,7 @@ Website được xuất bản trên **GitHub Pages**. Người đọc không c�
 | **Trang báo cáo chính** | https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/ |
 | **Sự kiện & hoạt động cộng đồng** | https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/events |
 | **Workshop MediMind Clinical AI** | https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop |
+| **Minh chứng Live Demo & Video** | https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop/5.7 · [YouTube Demo](https://www.youtube.com/watch?v=vF3kyvuShqo) |
 
 Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trình duyệt, cho phép mở thẳng từng mục báo cáo.
 
@@ -94,7 +95,7 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 | :--- | :--- | :--- |
 | Hồ sơ | [`content/`](content/) | Thông tin sinh viên & tổng quan báo cáo ([EN](content/_index.md) · [VI](content/_index.vi.md)) |
 | Worklog | [`content/1-Worklog/`](content/1-Worklog/) | Tiến độ từng tuần trong 12 tuần (`1.1` – `1.12`) |
-| Proposal | [`content/2-Proposal/`](content/2-Proposal/) | Đề xuất dự án MediMind Clinical AI, kiến trúc AWS 3 tầng & FinOps |
+| Proposal | [`content/2-Proposal/`](content/2-Proposal/) | Đề xuất MediMind Clinical AI (5 phân hệ, kiến trúc AWS 3 tầng, FinOps, 7 rủi ro trọng yếu & Video Demo) |
 | Blog | [`content/3-BlogsPosted/`](content/3-BlogsPosted/) | 3 bài viết kỹ thuật: Amazon Connect Health, AWS HealthImaging, Amazon DocumentDB |
 | Events | [`content/4-EventParticipated/`](content/4-EventParticipated/) | Nội dung và minh chứng 4 sự kiện AWS & Cloud/AI (`4.1` – `4.4`) |
 | Workshop | [`content/5-Workshop/`](content/5-Workshop/) | Các bước triển khai thực tế MediMind Clinical AI trên AWS (`5.1–5.5` & `5.7` hoàn thành; `5.6` chờ sau nghiệm thu) |
@@ -211,6 +212,25 @@ Toàn bộ hệ thống cô lập theo 3 tầng mạng (`Public` → `Private Ap
 | ![ASG Console](static/images/5-Workshop/5.5-Operations/19-asg-console.png) | ![Live Clinical Triage Red Flag](static/images/5-Workshop/5.5-Operations/24-live-clinical-triage-redflag.jpg) |
 
 > **Mục 5.6 (Dọn dẹp tài nguyên)** đã chuẩn bị sẵn runbook trong [`content/5-Workshop/5.6-Cleanup/`](content/5-Workshop/5.6-Cleanup/) và sẽ được thực thi sau khi hoàn tất buổi nghiệm thu & demo thực tế để đưa chi phí AWS về `$0`.
+
+### 5.7. Minh chứng Sản phẩm Chạy Thực tế (Live Demo & Video)
+
+Toàn bộ sản phẩm triển khai thực tế, video trình diễn end-to-end trên YouTube, mã nguồn dự án và bảng dự toán chi phí đều được công khai để kiểm chứng trực tiếp (chi tiết tại [`content/5-Workshop/5.7-Live-Demo/`](content/5-Workshop/5.7-Live-Demo/) hoặc [Web Chương 5.7](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop/5.7)):
+
+| Hạng mục minh chứng | Đường dẫn truy cập trực tiếp |
+| :--- | :--- |
+| **Ứng dụng Live HTTPS (CloudFront + AWS WAF)** | https://d2typ9pphzk4as.cloudfront.net |
+| **Video Demo Trực tiếp Toàn luồng (YouTube)** | [Xem Video Demo MediMind Clinical AI](https://www.youtube.com/watch?v=vF3kyvuShqo) |
+| **Mã nguồn Triển khai (`main`)** | [github.com/MediMind-Clinical-AI/chatbot_medical](https://github.com/MediMind-Clinical-AI/chatbot_medical) |
+| **Dự toán Chi phí AWS (13 dịch vụ · `$228.76/tháng`)** | [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=ec26a26022ee93e0eb9785a0048f4dca71eb6fb3) · [Official PDF](static/docs/medimind-aws-pricing-calculator.pdf) |
+
+[![MediMind Clinical AI — Live Demo trên AWS Multi-AZ](https://img.youtube.com/vi/vF3kyvuShqo/hqdefault.jpg)](https://www.youtube.com/watch?v=vF3kyvuShqo)
+
+- **Xác thực & Quản trị Hồ sơ:** Đăng nhập Google OAuth 2.0, đăng ký xác thực Email OTP 6 số, Onboarding hồ sơ sức khỏe lần đầu, đổi mật khẩu và kiểm chứng chặn sai mật khẩu.
+- **Sàng lọc Lâm sàng & Hybrid RAG:** Khung chat nổi đồng bộ trực tiếp sang tab Trợ lý sức khỏe, từ chối câu hỏi ngoài phạm vi y tế và kích hoạt thẻ cảnh báo Cờ Đỏ khẩn cấp (*Double Guardrails*).
+- **OCR Đối soát Đơn thuốc & Dinh dưỡng:** Tải ảnh đơn thuốc để Vision LLM bóc tách hoạt chất/liều dùng, tạo lịch nhắc uống thuốc; lập thực đơn dinh dưỡng theo Món lẻ / Combo mâm cơm kèm công thức nấu.
+- **Cơ sở Y tế & Đặt lịch khám:** Tìm kiếm cơ sở y tế theo vị trí trên Google Maps, điền phiếu khai tiền khám, đặt lịch hẹn và nhận Email xác nhận tự động.
+- **Đối chiếu Hạ tầng AWS Multi-AZ:** CloudFront HTTPS, AWS WAF chặn SQL Injection (`403 BLOCK`), VPC 3 tầng 6 Subnets, ALB `2/2 Healthy`, 2 Private EC2 ASG, EFS Dual-AZ, Private RDS PostgreSQL, Secrets Manager, CloudWatch Alarms và AWS Budgets.
 
 ---
 
