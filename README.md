@@ -14,7 +14,7 @@
 
 ## 📖 1. Giới thiệu (Overview)
 
-**AWS Worklog FCAJ** là nơi trình bày báo cáo thực tập của **Nguyễn Hoàng Khang** trong chương trình **AWS First Cloud AI Journey (FCAJ)**: nhật ký **12 tuần**, đề xuất dự án, **3 bài viết kỹ thuật**, **4 sự kiện cộng đồng**, workshop **6 chương**, tự đánh giá năng lực và phản hồi sau kỳ thực tập.
+**AWS Worklog FCAJ** là nơi trình bày báo cáo thực tập của **Nguyễn Hoàng Khang** trong chương trình **AWS First Cloud AI Journey (FCAJ)**: nhật ký **12 tuần**, đề xuất dự án, **3 bài viết kỹ thuật**, **4 sự kiện cộng đồng**, workshop **7 chương**, tự đánh giá năng lực và phản hồi sau kỳ thực tập.
 
 Website được xuất bản trên **GitHub Pages**. Người đọc không cần cài đặt công cụ hay chạy localhost. Tắt máy phát triển hoặc dừng server local **không làm ngừng website online**; website còn phục vụ khi repository và cấu hình GitHub Pages vẫn khả dụng.
 
@@ -34,9 +34,9 @@ Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trìn
 ## 🌟 2. Điểm nổi bật (Key Features)
 
 - 🌐 **Bilingual Experience**
-  - Chuyển đổi nội dung **Việt–Anh** toàn diện, gồm toàn văn **3 bài blog kỹ thuật** và **6 chương Workshop**.
+  - Chuyển đổi nội dung **Việt–Anh** toàn diện, gồm toàn văn **3 bài blog kỹ thuật** và **7 chương Workshop**.
 - 📚 **Learning Portfolio**
-  - Nhật ký **12 tuần**, proposal, **3 bài blog**, **4 sự kiện** và **6 chương workshop** trong cùng một giao diện.
+  - Nhật ký **12 tuần**, proposal, **3 bài blog**, **4 sự kiện** và **7 chương workshop** trong cùng một giao diện.
   - Mục chưa thực hiện (`5.6 Dọn dẹp tài nguyên`) được ghi rõ trạng thái, không đánh đồng với kết quả đã hoàn thành.
 - 🖼️ **Reading Experience**
   - Bài viết và tài liệu thực hành kèm sơ đồ kiến trúc, ảnh chụp màn hình AWS Console/CLI lưu cục bộ, trình phóng to ảnh và giao diện responsive.
@@ -63,7 +63,7 @@ Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trìn
 │   ├── 2-Proposal/                      # Đề xuất dự án MediMind Clinical AI trên AWS
 │   ├── 3-BlogsPosted/                   # Ba bài viết kỹ thuật AWS
 │   ├── 4-EventParticipated/             # Bốn sự kiện cộng đồng đã tham gia (4.1 – 4.4)
-│   ├── 5-Workshop/                      # Tài liệu workshop thực hành 6 chương (5.1 – 5.6)
+│   ├── 5-Workshop/                      # Tài liệu workshop thực hành 7 chương (5.1 – 5.7)
 │   ├── 6-Self-evaluation/               # Tự đánh giá 12 tiêu chí
 │   └── 7-Feedback/                      # Phản hồi và góp ý chương trình
 ├── static/                              # Tài nguyên giao diện, tài liệu & hình ảnh cục bộ
@@ -97,7 +97,7 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 | Proposal | [`content/2-Proposal/`](content/2-Proposal/) | Đề xuất dự án MediMind Clinical AI, kiến trúc AWS 3 tầng & FinOps |
 | Blog | [`content/3-BlogsPosted/`](content/3-BlogsPosted/) | 3 bài viết kỹ thuật: Amazon Connect Health, AWS HealthImaging, Amazon DocumentDB |
 | Events | [`content/4-EventParticipated/`](content/4-EventParticipated/) | Nội dung và minh chứng 4 sự kiện AWS & Cloud/AI (`4.1` – `4.4`) |
-| Workshop | [`content/5-Workshop/`](content/5-Workshop/) | Các bước triển khai thực tế MediMind Clinical AI trên AWS (`5.1–5.5` hoàn thành; `5.6` chờ sau nghiệm thu) |
+| Workshop | [`content/5-Workshop/`](content/5-Workshop/) | Các bước triển khai thực tế MediMind Clinical AI trên AWS (`5.1–5.5` & `5.7` hoàn thành; `5.6` chờ sau nghiệm thu) |
 | Evaluation | [`content/6-Self-evaluation/`](content/6-Self-evaluation/) | Tự đánh giá 12 tiêu chí năng lực & kế hoạch cải thiện |
 | Feedback | [`content/7-Feedback/`](content/7-Feedback/) | Phản hồi và góp ý chương trình FCAJ |
 
@@ -107,10 +107,11 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 
 - **Trang Workshop chi tiết trên Web:** https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop
 - **Ứng dụng MediMind Clinical AI đang chạy Live HTTPS:** https://d2typ9pphzk4as.cloudfront.net
-- **Kho mã nguồn triển khai (`main`):** https://github.com/khiemdong2005/chatbot_medical
+- **Video Demo End-to-End (YouTube):** https://www.youtube.com/watch?v=vF3kyvuShqo
+- **Kho mã nguồn triển khai (`main`):** https://github.com/MediMind-Clinical-AI/chatbot_medical
 - **Dự toán AWS Pricing Calculator (13 dịch vụ · `$228.76/tháng`):** [Mở Estimate](https://calculator.aws/#/estimate?id=ec26a26022ee93e0eb9785a0048f4dca71eb6fb3) · [Xem PDF gốc](static/docs/medimind-aws-pricing-calculator.pdf)
 
-### Lộ trình thực hành theo từng bước (`5.1` → `5.6`)
+### Lộ trình thực hành theo từng bước (`5.1` → `5.7`)
 
 | Chương | Các bước thực hiện | Trạng thái |
 | :--- | :--- | :---: |
@@ -120,6 +121,7 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 | [**5.4. Đóng gói & Triển khai**](content/5-Workshop/5.4-Deploy-MediMind/) | 9 bước tuần tự: ECR & CodeBuild (`333.87 MB`) → Private EC2 + EBS `20 GB` KMS → SSM & Auto-RAG → ALB/TG → AWS WAF (4 luật) → CloudFront HTTPS → Amazon EFS → Dual-AZ ASG (`2 Healthy`) | ✅ Hoàn thành |
 | [**5.5. Vận hành & Kiểm thử Live**](content/5-Workshop/5.5-Operations/) | CloudWatch Logs & 5 Alarms + SNS, `$20` AWS Budgets, xác thực Live `/health`, WAF SQLi `403` & Clinical Triage Red Flag | ✅ Hoàn thành |
 | [**5.6. Dọn dẹp tài nguyên**](content/5-Workshop/5.6-Cleanup/) | Runbook xóa toàn bộ tài nguyên AWS & đối soát Billing về `$0` sau nghiệm thu | ⏳ Chưa thực hiện *(sau bảo vệ)* |
+| [**5.7. Minh chứng Demo Live**](content/5-Workshop/5.7-Live-Demo/) | Tổng hợp link Live HTTPS, video YouTube end-to-end, source repository & ảnh chụp vận hành thực tế | ✅ Hoàn thành |
 
 ---
 
