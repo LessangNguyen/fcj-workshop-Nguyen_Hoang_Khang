@@ -14,7 +14,7 @@
 
 ## 📖 1. Giới thiệu (Overview)
 
-**AWS Worklog FCAJ** là nơi trình bày báo cáo thực tập của **Nguyễn Hoàng Khang** trong chương trình **AWS First Cloud AI Journey (FCAJ)**: nhật ký **12 tuần**, đề xuất dự án, **3 bài viết kỹ thuật**, **4 sự kiện cộng đồng**, workshop **8 chương**, tự đánh giá năng lực và phản hồi sau kỳ thực tập.
+**AWS Worklog FCAJ** là nơi trình bày báo cáo thực tập của **Nguyễn Hoàng Khang** trong chương trình **AWS First Cloud AI Journey (FCAJ)**: nhật ký **12 tuần**, đề xuất dự án, **3 bài viết kỹ thuật**, **5 sự kiện cộng đồng**, workshop **8 chương**, tự đánh giá năng lực và phản hồi sau kỳ thực tập.
 
 Website được xuất bản trên **GitHub Pages**. Người đọc không cần cài đặt công cụ hay chạy localhost. Tắt máy phát triển hoặc dừng server local **không làm ngừng website online**; website còn phục vụ khi repository và cấu hình GitHub Pages vẫn khả dụng.
 
@@ -37,7 +37,7 @@ Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trìn
 - 🌐 **Bilingual Experience**
   - Chuyển đổi nội dung **Việt–Anh** toàn diện, gồm toàn văn **3 bài blog kỹ thuật** và **8 chương Workshop**.
 - 📚 **Learning Portfolio**
-  - Nhật ký **12 tuần**, proposal, **3 bài blog**, **4 sự kiện** và **8 chương workshop** trong cùng một giao diện.
+  - Nhật ký **12 tuần**, proposal, **3 bài blog**, **5 sự kiện** và **8 chương workshop** trong cùng một giao diện.
   - Mục chờ sau nghiệm thu (`5.6 Dọn dẹp tài nguyên`) và định hướng tương lai (`5.8`) được tách rõ trạng thái, không đánh đồng với phần đã triển khai.
 - 🖼️ **Reading Experience**
   - Bài viết và tài liệu thực hành kèm sơ đồ kiến trúc, ảnh chụp màn hình AWS Console/CLI lưu cục bộ, trình phóng to ảnh và giao diện responsive.
@@ -63,7 +63,7 @@ Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trìn
 │   ├── 1-Worklog/                       # Nhật ký 12 tuần (1.1 – 1.12)
 │   ├── 2-Proposal/                      # Đề xuất dự án MediMind Clinical AI trên AWS
 │   ├── 3-BlogsPosted/                   # Ba bài viết kỹ thuật AWS
-│   ├── 4-EventParticipated/             # Bốn sự kiện cộng đồng đã tham gia (4.1 – 4.4)
+│   ├── 4-EventParticipated/             # Năm sự kiện cộng đồng đã tham gia (4.1 – 4.5)
 │   ├── 5-Workshop/                      # Tài liệu workshop thực hành 8 chương (5.1 – 5.8)
 │   ├── 6-Self-evaluation/               # Tự đánh giá 12 tiêu chí
 │   └── 7-Feedback/                      # Phản hồi và góp ý chương trình
@@ -76,7 +76,7 @@ Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trìn
 │   │   ├── avatar.png                   # Ảnh đại diện sinh viên
 │   │   ├── 2-Proposal/                  # Sơ đồ kiến trúc & bảng tính AWS Pricing
 │   │   ├── 3-BlogsPosted/               # Sơ đồ minh họa cho 3 bài blog
-│   │   ├── 4-EventParticipated/         # Ảnh minh chứng 4 sự kiện (4.1 – 4.4)
+│   │   ├── 4-EventParticipated/         # Ảnh minh chứng 5 sự kiện (4.1 – 4.5)
 │   │   └── 5-Workshop/                  # Ảnh chụp Console & CLI các bước triển khai
 │   └── ui-fcaj/aws-fcaj-logo.png        # Logo trang tổng quan
 ├── checks/
@@ -97,7 +97,7 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 | Worklog | [`content/1-Worklog/`](content/1-Worklog/) | Tiến độ từng tuần trong 12 tuần (`1.1` – `1.12`) |
 | Proposal | [`content/2-Proposal/`](content/2-Proposal/) | Đề xuất MediMind Clinical AI (5 phân hệ, kiến trúc AWS 3 tầng, FinOps, 7 rủi ro trọng yếu & Video Demo) |
 | Blog | [`content/3-BlogsPosted/`](content/3-BlogsPosted/) | 3 bài viết kỹ thuật: Amazon Connect Health, AWS HealthImaging, Amazon DocumentDB |
-| Events | [`content/4-EventParticipated/`](content/4-EventParticipated/) | Nội dung và minh chứng 4 sự kiện AWS & Cloud/AI (`4.1` – `4.4`) |
+| Events | [`content/4-EventParticipated/`](content/4-EventParticipated/) | Nội dung và minh chứng 5 sự kiện AWS & Cloud/AI (`4.1` – `4.5`) |
 | Workshop | [`content/5-Workshop/`](content/5-Workshop/) | Tài liệu 8 chương triển khai & vận hành MediMind Clinical AI trên AWS (`5.1–5.5`, `5.7–5.8` hoàn thành; `5.6` hướng dẫn dọn dẹp 5 bước sẵn sàng chạy sau nghiệm thu) |
 | Evaluation | [`content/6-Self-evaluation/`](content/6-Self-evaluation/) | Tự đánh giá 12 tiêu chí năng lực & kế hoạch cải thiện |
 | Feedback | [`content/7-Feedback/`](content/7-Feedback/) | Phản hồi và góp ý chương trình FCAJ |

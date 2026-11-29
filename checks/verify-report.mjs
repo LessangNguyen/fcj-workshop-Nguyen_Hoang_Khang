@@ -102,8 +102,8 @@ if (!pathsMatch) {
     if ((assembled.blogEntries || []).length !== 3) {
       fail(`Expected 3 blogEntries, got ${(assembled.blogEntries || []).length}`);
     }
-    if ((assembled.eventEntries || []).length !== 4) {
-      fail(`Expected 4 eventEntries, got ${(assembled.eventEntries || []).length}`);
+    if ((assembled.eventEntries || []).length !== 5) {
+      fail(`Expected 5 eventEntries, got ${(assembled.eventEntries || []).length}`);
     }
     if ((assembled.workshopChapters || []).length !== 8) {
       fail(`Expected 8 workshopChapters, got ${(assembled.workshopChapters || []).length}`);
@@ -142,11 +142,11 @@ if (!pathsMatch) {
       }
     }
 
-    // 4. Verify static/images/4-EventParticipated has only folders 4.1..4.4 and all files are referenced
+    // 4. Verify static/images/4-EventParticipated has only folders 4.1..4.5 and all files are referenced
     const evImgRoot = path.join(ROOT, 'static/images/4-EventParticipated');
     if (fs.existsSync(evImgRoot)) {
       const subdirs = fs.readdirSync(evImgRoot, { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name).sort();
-      const expectedDirs = ['4.1-Event1', '4.2-Event2', '4.3-Event3', '4.4-Event4'];
+      const expectedDirs = ['4.1-Event1', '4.2-Event2', '4.3-Event3', '4.4-Event4', '4.5-Event5'];
       if (JSON.stringify(subdirs) !== JSON.stringify(expectedDirs)) {
         fail(`static/images/4-EventParticipated dirs mismatch: got ${JSON.stringify(subdirs)}`);
       }
@@ -212,4 +212,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log('PASS: All SPA paths, frontmatter JSON, 12 worklogs, 4 events, 3 blogs, 8 workshop chapters, avatar.png, and local image links verified.');
+console.log('PASS: All SPA paths, frontmatter JSON, 12 worklogs, 5 events, 3 blogs, 8 workshop chapters, avatar.png, and local image links verified.');

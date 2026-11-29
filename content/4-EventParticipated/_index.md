@@ -5,7 +5,7 @@ weight: 4
 chapter: false
 ---
 
-Throughout my participation in learning activities and technology community networking events, I have had the opportunity to attend **four events related to AWS Cloud, Artificial Intelligence, and AI Engineering**. Each event has provided valuable knowledge, practical insights, and opportunities to connect with industry experts and like-minded individuals who share similar interests and career goals in the technology field.
+Throughout my participation in learning activities and technology community networking events, I have had the opportunity to attend **five events related to AWS Cloud, Artificial Intelligence, and AI Engineering**. Each event has provided valuable knowledge, practical insights, and opportunities to connect with industry experts and like-minded individuals who share similar interests and career goals in the technology field.
 
 Below is the list of events I have participated in:
 
@@ -65,8 +65,22 @@ Below is the list of events I have participated in:
 
  **Main Topics:** Participating in FCAJ Mini Meetup and Cloud & AI Infrastructure Meetup, exploring Cloud Quest, Object Storage, LLM Serving, GPU Inference, NVIDIA Dynamo, RAG, and Agentic AI through knowledge-sharing sessions led by industry experts.
 
+### [Event 5 – From Prototype to Production](4.5-Event5/)
+
+ **Event Name:** From Prototype to Production
+
+ **Date & Time:** 08:30 – 11:30 AM, Saturday, November 14, 2026
+
+ **Location:** AWS Vietnam Office – 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+
+ **Speakers:** Ms. Khang Duong and FCAJ Members
+
+ **Role:** Workforce Bootcamp Intern (Attendee)
+
+ **Main Topics:** Bridging the gap from Prototype to Enterprise Production ("One Restaurant" analogy), the Four Core Pillars (Security with KMS/IAM/Bedrock Guardrails, Elastic Scalability, Reliability, Cost Efficiency), and deploying Strands Agent on Multi-AZ Amazon ECS/Fargate with Amazon Bedrock, Tavily, and LangFuse.
+
 ---
 
-Through these four events, I have had the opportunity to expand my knowledge of AWS Cloud, AI Engineering, and emerging technologies used in real-world applications. Beyond technical knowledge, these experiences have also helped me develop problem-solving skills, communication skills, networking abilities, and a clearer career direction toward becoming an **AI Engineer**.
+Through these five events, I have had the opportunity to expand my knowledge of AWS Cloud, AI Engineering, and emerging technologies used in real-world applications. Beyond technical knowledge, these experiences have also helped me develop problem-solving skills, communication skills, networking abilities, and a clearer career direction toward becoming an **AI Engineer**.
 
 These experiences motivate me to keep learning, practicing, and transforming the knowledge I have gained into technology projects with practical value.

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Trong quá trình tham gia các hoạt động học tập và kết nối cộng đồng công nghệ, tôi đã có cơ hội tham dự **4 sự kiện liên quan đến AWS Cloud, Artificial Intelligence và AI Engineering**. Mỗi sự kiện mang đến những kiến thức mới, góc nhìn thực tiễn và cơ hội giao lưu với các chuyên gia cũng như những người có cùng định hướng phát triển trong lĩnh vực công nghệ.
+Trong quá trình tham gia các hoạt động học tập và kết nối cộng đồng công nghệ, tôi đã có cơ hội tham dự **5 sự kiện liên quan đến AWS Cloud, Artificial Intelligence và AI Engineering**. Mỗi sự kiện mang đến những kiến thức mới, góc nhìn thực tiễn và cơ hội giao lưu với các chuyên gia cũng như những người có cùng định hướng phát triển trong lĩnh vực công nghệ.
 
 Dưới đây là danh sách các sự kiện tôi đã tham gia:
 
@@ -66,8 +66,22 @@ Dưới đây là danh sách các sự kiện tôi đã tham gia:
 
 &emsp;**Nội dung chính:** Tham gia FCAJ Mini Meetup và Cloud & AI Infrastructure Meetup, tìm hiểu Cloud Quest, Object Storage, LLM Serving, GPU Inference, NVIDIA Dynamo, RAG và Agentic AI thông qua các phần chia sẻ từ chuyên gia.
 
+### [Event 5](4.5-Event5/)
+
+&emsp;**Tên sự kiện:** From Prototype to Production
+
+&emsp;**Thời gian:** 08:30 – 11:30 sáng, Thứ Bảy, ngày 14/11/2026
+
+&emsp;**Địa điểm:** Văn phòng AWS Việt Nam – Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh
+
+&emsp;**Diễn giả:** Chị Khang Dương và các thành viên FCAJ Member
+
+&emsp;**Vai trò trong sự kiện:** Thực tập sinh tham dự (Workforce Bootcamp Intern - Attendee)
+
+&emsp;**Nội dung chính:** Thu hẹp khoảng cách từ Prototype đến Production ("One Restaurant"), Bốn trụ cột Enterprise AI (Security với KMS/IAM/Bedrock Guardrails, Elastic Scalability, Reliability, Cost Efficiency) và kiến trúc tham chiếu Strands Agent trên Multi-AZ Amazon ECS/Fargate tích hợp Amazon Bedrock, Tavily và LangFuse.
+
 ---
 
-Thông qua 4 sự kiện trên, tôi có cơ hội mở rộng kiến thức về AWS Cloud, AI Engineering và các công nghệ mới đang được ứng dụng trong thực tế. Bên cạnh kiến thức chuyên môn, những hoạt động này còn giúp tôi phát triển tư duy giải quyết vấn đề, kỹ năng giao tiếp, khả năng kết nối cộng đồng và định hướng rõ ràng hơn trên con đường trở thành **AI Engineer**.
+Thông qua 5 sự kiện trên, tôi có cơ hội mở rộng kiến thức về AWS Cloud, AI Engineering và các công nghệ mới đang được ứng dụng trong thực tế. Bên cạnh kiến thức chuyên môn, những hoạt động này còn giúp tôi phát triển tư duy giải quyết vấn đề, kỹ năng giao tiếp, khả năng kết nối cộng đồng và định hướng rõ ràng hơn trên con đường trở thành **AI Engineer**.
 
 Đây cũng là động lực để tôi tiếp tục học hỏi, thực hành và biến những kiến thức đã tiếp thu thành các dự án công nghệ có giá trị thực tiễn.
