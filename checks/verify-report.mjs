@@ -105,8 +105,8 @@ if (!pathsMatch) {
     if ((assembled.eventEntries || []).length !== 4) {
       fail(`Expected 4 eventEntries, got ${(assembled.eventEntries || []).length}`);
     }
-    if ((assembled.workshopChapters || []).length !== 7) {
-      fail(`Expected 7 workshopChapters, got ${(assembled.workshopChapters || []).length}`);
+    if ((assembled.workshopChapters || []).length !== 8) {
+      fail(`Expected 8 workshopChapters, got ${(assembled.workshopChapters || []).length}`);
     }
 
     // Verify every photo referenced in eventEntries & workshopChapters & proposal exists on disk
@@ -212,4 +212,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log('PASS: All SPA paths, frontmatter JSON, 12 worklogs, 4 events, 3 blogs, 7 workshop chapters, avatar.png, and local image links verified.');
+console.log('PASS: All SPA paths, frontmatter JSON, 12 worklogs, 4 events, 3 blogs, 8 workshop chapters, avatar.png, and local image links verified.');

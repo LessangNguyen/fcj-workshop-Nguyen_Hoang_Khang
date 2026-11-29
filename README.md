@@ -14,7 +14,7 @@
 
 ## 📖 1. Giới thiệu (Overview)
 
-**AWS Worklog FCAJ** là nơi trình bày báo cáo thực tập của **Nguyễn Hoàng Khang** trong chương trình **AWS First Cloud AI Journey (FCAJ)**: nhật ký **12 tuần**, đề xuất dự án, **3 bài viết kỹ thuật**, **4 sự kiện cộng đồng**, workshop **7 chương**, tự đánh giá năng lực và phản hồi sau kỳ thực tập.
+**AWS Worklog FCAJ** là nơi trình bày báo cáo thực tập của **Nguyễn Hoàng Khang** trong chương trình **AWS First Cloud AI Journey (FCAJ)**: nhật ký **12 tuần**, đề xuất dự án, **3 bài viết kỹ thuật**, **4 sự kiện cộng đồng**, workshop **8 chương**, tự đánh giá năng lực và phản hồi sau kỳ thực tập.
 
 Website được xuất bản trên **GitHub Pages**. Người đọc không cần cài đặt công cụ hay chạy localhost. Tắt máy phát triển hoặc dừng server local **không làm ngừng website online**; website còn phục vụ khi repository và cấu hình GitHub Pages vẫn khả dụng.
 
@@ -35,10 +35,10 @@ Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trìn
 ## 🌟 2. Điểm nổi bật (Key Features)
 
 - 🌐 **Bilingual Experience**
-  - Chuyển đổi nội dung **Việt–Anh** toàn diện, gồm toàn văn **3 bài blog kỹ thuật** và **7 chương Workshop**.
+  - Chuyển đổi nội dung **Việt–Anh** toàn diện, gồm toàn văn **3 bài blog kỹ thuật** và **8 chương Workshop**.
 - 📚 **Learning Portfolio**
-  - Nhật ký **12 tuần**, proposal, **3 bài blog**, **4 sự kiện** và **7 chương workshop** trong cùng một giao diện.
-  - Mục chưa thực hiện (`5.6 Dọn dẹp tài nguyên`) được ghi rõ trạng thái, không đánh đồng với kết quả đã hoàn thành.
+  - Nhật ký **12 tuần**, proposal, **3 bài blog**, **4 sự kiện** và **8 chương workshop** trong cùng một giao diện.
+  - Mục chờ sau nghiệm thu (`5.6 Dọn dẹp tài nguyên`) và định hướng tương lai (`5.8`) được tách rõ trạng thái, không đánh đồng với phần đã triển khai.
 - 🖼️ **Reading Experience**
   - Bài viết và tài liệu thực hành kèm sơ đồ kiến trúc, ảnh chụp màn hình AWS Console/CLI lưu cục bộ, trình phóng to ảnh và giao diện responsive.
 - 🗂️ **Repository-driven Content**
@@ -64,7 +64,7 @@ Phần `#/events` và `#/workshop` là các tuyến điều hướng phía trìn
 │   ├── 2-Proposal/                      # Đề xuất dự án MediMind Clinical AI trên AWS
 │   ├── 3-BlogsPosted/                   # Ba bài viết kỹ thuật AWS
 │   ├── 4-EventParticipated/             # Bốn sự kiện cộng đồng đã tham gia (4.1 – 4.4)
-│   ├── 5-Workshop/                      # Tài liệu workshop thực hành 7 chương (5.1 – 5.7)
+│   ├── 5-Workshop/                      # Tài liệu workshop thực hành 8 chương (5.1 – 5.8)
 │   ├── 6-Self-evaluation/               # Tự đánh giá 12 tiêu chí
 │   └── 7-Feedback/                      # Phản hồi và góp ý chương trình
 ├── static/                              # Tài nguyên giao diện, tài liệu & hình ảnh cục bộ
@@ -98,7 +98,7 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 | Proposal | [`content/2-Proposal/`](content/2-Proposal/) | Đề xuất MediMind Clinical AI (5 phân hệ, kiến trúc AWS 3 tầng, FinOps, 7 rủi ro trọng yếu & Video Demo) |
 | Blog | [`content/3-BlogsPosted/`](content/3-BlogsPosted/) | 3 bài viết kỹ thuật: Amazon Connect Health, AWS HealthImaging, Amazon DocumentDB |
 | Events | [`content/4-EventParticipated/`](content/4-EventParticipated/) | Nội dung và minh chứng 4 sự kiện AWS & Cloud/AI (`4.1` – `4.4`) |
-| Workshop | [`content/5-Workshop/`](content/5-Workshop/) | Các bước triển khai thực tế MediMind Clinical AI trên AWS (`5.1–5.5` & `5.7` hoàn thành; `5.6` chờ sau nghiệm thu) |
+| Workshop | [`content/5-Workshop/`](content/5-Workshop/) | Tài liệu 8 chương triển khai & vận hành MediMind Clinical AI trên AWS (`5.1–5.5`, `5.7–5.8` hoàn thành; `5.6` hướng dẫn dọn dẹp 5 bước sẵn sàng chạy sau nghiệm thu) |
 | Evaluation | [`content/6-Self-evaluation/`](content/6-Self-evaluation/) | Tự đánh giá 12 tiêu chí năng lực & kế hoạch cải thiện |
 | Feedback | [`content/7-Feedback/`](content/7-Feedback/) | Phản hồi và góp ý chương trình FCAJ |
 
@@ -112,7 +112,7 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 - **Kho mã nguồn triển khai (`main`):** https://github.com/MediMind-Clinical-AI/chatbot_medical
 - **Dự toán AWS Pricing Calculator (13 dịch vụ · `$228.76/tháng`):** [Mở Estimate](https://calculator.aws/#/estimate?id=ec26a26022ee93e0eb9785a0048f4dca71eb6fb3) · [Xem PDF gốc](static/docs/medimind-aws-pricing-calculator.pdf)
 
-### Lộ trình thực hành theo từng bước (`5.1` → `5.7`)
+### Lộ trình thực hành theo từng bước (`5.1` → `5.8`)
 
 | Chương | Các bước thực hiện | Trạng thái |
 | :--- | :--- | :---: |
@@ -121,8 +121,9 @@ Cây trên thể hiện các thành phần chính, không liệt kê toàn bộ 
 | [**5.3. Hạ tầng AWS 3 Tầng**](content/5-Workshop/5.3-AWS-Infrastructure/) | 9 bước tuần tự: VPC & 6 Subnets → IGW/2 NAT GW/Route Tables → 3 SG lồng nhau → IAM Role → RDS PostgreSQL 16.16 → S3 Backup → 3 Secrets Manager → S3 Gateway Endpoint | ✅ Hoàn thành |
 | [**5.4. Đóng gói & Triển khai**](content/5-Workshop/5.4-Deploy-MediMind/) | 9 bước tuần tự: ECR & CodeBuild (`333.87 MB`) → Private EC2 + EBS `20 GB` KMS → SSM & Auto-RAG → ALB/TG → AWS WAF (4 luật) → CloudFront HTTPS → Amazon EFS → Dual-AZ ASG (`2 Healthy`) | ✅ Hoàn thành |
 | [**5.5. Vận hành & Kiểm thử Live**](content/5-Workshop/5.5-Operations/) | CloudWatch Logs & 5 Alarms + SNS, `$20` AWS Budgets, xác thực Live `/health`, WAF SQLi `403` & Clinical Triage Red Flag | ✅ Hoàn thành |
-| [**5.6. Dọn dẹp tài nguyên**](content/5-Workshop/5.6-Cleanup/) | Runbook xóa toàn bộ tài nguyên AWS & đối soát Billing về `$0` sau nghiệm thu | ⏳ Chưa thực hiện *(sau bảo vệ)* |
+| [**5.6. Dọn dẹp tài nguyên**](content/5-Workshop/5.6-Cleanup/) | Hướng dẫn 5 bước AWS Console & CLI theo thứ tự phụ thuộc (CloudFront/WAF → ASG/ALB/EFS → RDS/NAT/EIP → S3/ECR/IAM/VPC) & checklist `$0.00/ngày` sẵn sàng chạy sau bảo vệ | ⏳ Sẵn sàng chạy *(sau bảo vệ)* |
 | [**5.7. Minh chứng Demo Live**](content/5-Workshop/5.7-Live-Demo/) | Tổng hợp link Live HTTPS, video YouTube end-to-end, source repository & ảnh chụp vận hành thực tế | ✅ Hoàn thành |
+| [**5.8. Hướng phát triển tương lai**](content/5-Workshop/5.8-Future-Enhancements/) | Định hướng sau thực tập: mở rộng tính năng người dùng, Hybrid OCR giảm latency & nâng cấp hạ tầng AWS (ECS Fargate, SQS, Route 53 + ACM, RDS Multi-AZ) | 📋 Định hướng |
 
 ---
 
@@ -231,6 +232,14 @@ Toàn bộ sản phẩm triển khai thực tế, video trình diễn end-to-end
 - **OCR Đối soát Đơn thuốc & Dinh dưỡng:** Tải ảnh đơn thuốc để Vision LLM bóc tách hoạt chất/liều dùng, tạo lịch nhắc uống thuốc; lập thực đơn dinh dưỡng theo Món lẻ / Combo mâm cơm kèm công thức nấu.
 - **Cơ sở Y tế & Đặt lịch khám:** Tìm kiếm cơ sở y tế theo vị trí trên Google Maps, điền phiếu khai tiền khám, đặt lịch hẹn và nhận Email xác nhận tự động.
 - **Đối chiếu Hạ tầng AWS Multi-AZ:** CloudFront HTTPS, AWS WAF chặn SQL Injection (`403 BLOCK`), VPC 3 tầng 6 Subnets, ALB `2/2 Healthy`, 2 Private EC2 ASG, EFS Dual-AZ, Private RDS PostgreSQL, Secrets Manager, CloudWatch Alarms và AWS Budgets.
+
+### 5.8. Hướng phát triển tương lai (Future Enhancements)
+
+Các định hướng cải tiến dự kiến sau kỳ thực tập (chi tiết tại [`content/5-Workshop/5.8-Future-Enhancements/`](content/5-Workshop/5.8-Future-Enhancements/) hoặc [Web Chương 5.8](https://lessangnguyen.github.io/fcj-workshop-Nguyen_Hoang_Khang/#/workshop/5.8)):
+
+- **5.8.1. Mở rộng tính năng người dùng:** Hỗ trợ hồ sơ người thân trong cùng tài khoản, gửi thông báo nhắc uống thuốc tự động qua email/push, nhập triệu chứng bằng giọng nói tiếng Việt (*Speech-to-Text*) và biểu đồ chỉ số sức khỏe hằng ngày.
+- **5.8.2. Cải thiện AI, Hybrid OCR & dữ liệu:** Xây dựng **Hybrid Model** kết hợp bộ đọc OCR nhẹ (tách vùng chữ/bảng nhanh) với Vision LLM (xử lý vùng mờ/viết tắt) để giảm độ trễ và tăng độ chính xác; kiểm tra trùng thuốc giữa nhiều đơn; mở rộng dữ liệu bệnh lý Việt Nam & cân nhắc **Amazon Bedrock**.
+- **5.8.3. Nâng cấp hạ tầng AWS dài hạn:** Chuyển từ EC2 sang **Amazon ECS Fargate**, tách xử lý ảnh OCR nặng & email sang **Amazon SQS**, gắn tên miền riêng với **Route 53 + ACM** và bật **RDS Multi-AZ**.
 
 ---
 
