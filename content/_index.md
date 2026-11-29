@@ -2,7 +2,7 @@
 report_key: "studentInfo"
 report_language: "en"
 report_current_week: 12
-report_shared: {"fullName":"Nguyễn Hoàng Khang","studentId":"","className":"FCAJ - FPT - Season 4","phone":"0918435153","email":"lessangthrug1905@gmail.com","avatarDataUrl":"static/images/avatar.png"}
+report_shared: {"fullName":"Nguyễn Hoàng Khang","studentId":"SE190133","className":"FCAJ - FPT - Season 4","phone":"0918435153","email":"lessangthrug1905@gmail.com","avatarDataUrl":"static/images/avatar.png"}
 report_fields: {"university":"FPT University","major":"Artificial Intelligence","company":"Amazon Web Services Viet Nam Company Limited","position":"Workforce Bootcamp - First Cloud AI Journey","duration":"From 14/09/2026 to 14/12/2026"}
 title: "Internship Report"
 date: 2026-09-14
